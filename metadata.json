@@ -1,0 +1,6 @@
+{
+  "name": "Vespera Voice",
+  "description": "Natural human-sounding voice assistant with trainable Python AI, live web search, and neural text-to-speech.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
